@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Portfolio of Mohamed Althaf, Computer Engineer and IT Support Specialist based in Kandy, Sri Lanka.">
+  <title>Mohamed Althaf Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@400..800&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h9"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2.5a2.5 2.5 0 015 0V16"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h14v15H6a2 2 0 00-2 2V5z"/><path d="M4 20a2 2 0 002 2h14v-4"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4" rx="0.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5"/><circle cx="12" cy="3.5" r="1"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.2L3 18l3 3 6.5-6.3a4 4 0 005.2-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6z"/></symbol>
+  <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></symbol>
+</svg>
+
+<header class="header" id="header">
+  <nav class="nav">
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link active-link">Home</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#work" class="nav__link">Works</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#certs" class="nav__link">Education</a></li>
+        <li><a href="#contact" class="nav__contact">Contact me</a></li>
+      </ul>
+      <button class="nav__close" id="nav-close" type="button" aria-label="Close menu"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+
+    <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Open menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+  </nav>
+</header>
+
+<main class="main">
+  <!-- HOME -->
+  <section class="home section" id="home">
+    <div class="blob blob--big" style="top:12%;left:-60px"></div>
+    <div class="blob blob--small" style="top:38%;right:-20px"></div>
+    <div class="home__container container">
+      <div class="home__data">
+        <p class="home__greeting">Hi! I'm Mohamed Althaf, based in Kandy, Sri Lanka</p>
+        <h1 class="home__title">Computer Engineer <span id="typed">IT Systems &amp; Network Specialist</span></h1>
+        <p class="home__tagline">Engineering Reliable Technology. Solving Real-World Problems.</p>
+        <p class="home__description">I design, build, configure, maintain, and troubleshoot computer systems and IT infrastructure. With a strong foundation in computer hardware, software, and networking, I focus on delivering reliable, efficient, and practical technology solutions that address real-world challenges.</p>
+      </div>
+
+      <div class="home__visual">
+        <div class="home__card-back"></div>
+        <div class="home__card"><img src="assets/img/me.jpg" alt="Mohamed Althaf" width="720" height="960"></div>
+        <div class="home__badge">
+          <svg class="home__badge-text" viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="circle-path" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"/></defs>
+            <text><textPath href="#circle-path" startOffset="0">Scroll down · Scroll down · Scroll down ·</textPath></text>
+          </svg>
+          <a href="#about" class="home__badge-link" aria-label="Scroll to about"><svg class="icon"><use href="#i-arrow-down"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="about__container container">
+      <h2 class="about__title">Professional <span>Profile</span></h2>
+      <div class="about__info">
+        <p>Innovative and ambitious Computer Engineer with a strong foundation in software and hardware development. Passionate about building technology-driven solutions to real-world problems with a growing interest in entrepreneurship and emerging technologies. A curious and driven learner committed to continuous growth, innovation and making a meaningful impact through technology.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <h2 class="section__title"><span>Experience</span></h2>
+    <div class="experience__container container">
+      <article class="exp">
+        <p class="exp__date">2022 – Present</p>
+        <div>
+          <h3>IT Support Specialist</h3>
+          <p class="exp__org">Freelance / Self-Employed</p>
+          <ul>
+            <li>Diagnosed and resolved hardware and software issues for clients.</li>
+            <li>Installed, configured and maintained computer systems and networks.</li>
+            <li>Explained technical problems and solutions in simple terms so non-technical users could understand.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="exp">
+        <p class="exp__date">2021 – 2026</p>
+        <div>
+          <h3>Computer Specialist</h3>
+          <p class="exp__org">Academic / Personal Projects</p>
+          <ul>
+            <li>Configured and optimized CPU, memory and I/O systems.</li>
+            <li>Performed system testing, debugging and performance improvements.</li>
+            <li>Assembled systems, configured BIOS/UEFI settings and installed Windows and drivers.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="exp">
+        <p class="exp__date">2023 – 2024</p>
+        <div>
+          <h3>ICT and English Teacher</h3>
+          <p class="exp__org">Sri Ramakrishna Central College</p>
+          <ul>
+            <li>Delivered technology-focused lessons on computer fundamentals, hardware and software.</li>
+            <li>Integrated digital tools to enhance student learning and engagement.</li>
+            <li>Guided students in basic programming and IT skills development.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work section" id="work">
+    <h2 class="section__title">Explore My <span>Projects</span></h2>
+    <div class="work__container container">
+      <article class="work__card">
+        <div class="work__media"><svg class="icon" role="img" aria-label="Server"><use href="#i-server"/></svg></div>
+        <p class="work__tag">Home lab · 2023 – 2026</p>
+        <h3>Active Directory Home Lab</h3>
+        <ul>
+          <li>Built a Windows Server domain in VirtualBox with users, groups and a password policy.</li>
+          <li>Joined a Windows 11 client to the domain and managed accounts through Active Directory.</li>
+        </ul>
+      </article>
+      <article class="work__card">
+        <div class="work__media"><svg class="icon" role="img" aria-label="Assistant"><use href="#i-bot"/></svg></div>
+        <p class="work__tag">Personal project</p>
+        <h3>Vamp, AI Virtual Assistant</h3>
+        <ul>
+          <li>Designed and built a personal AI virtual assistant.</li>
+        </ul>
+      </article>
+      <article class="work__card">
+        <div class="work__media"><svg class="icon" role="img" aria-label="Processor chip"><use href="#i-chip"/></svg></div>
+        <p class="work__tag">Academic / personal projects · 2021 – 2026</p>
+        <h3>Computer Systems Work</h3>
+        <ul>
+          <li>Configured and optimized CPU, memory and I/O systems.</li>
+          <li>Assembled systems, configured BIOS/UEFI settings and installed Windows and drivers.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <h2 class="section__title"><span>Services</span></h2>
+    <div class="services__container container">
+      <details class="service" name="services" open>
+        <summary><span class="service__title"><svg class="icon"><use href="#i-chip"/></svg>Computer Hardware Engineering</span><svg class="icon service__toggle"><use href="#i-plus"/></svg></summary>
+        <p>System assembly, component installation, upgrades, diagnostics, and maintenance.</p>
+      </details>
+      <details class="service" name="services">
+        <summary><span class="service__title"><svg class="icon"><use href="#i-server"/></svg>IT Systems Administration</span><svg class="icon service__toggle"><use href="#i-plus"/></svg></summary>
+        <p>Operating system installation, configuration, optimization, and troubleshooting.</p>
+      </details>
+      <details class="service" name="services">
+        <summary><span class="service__title"><svg class="icon"><use href="#i-network"/></svg>Computer Networking</span><svg class="icon service__toggle"><use href="#i-plus"/></svg></summary>
+        <p>Network setup, configuration, connectivity troubleshooting, and infrastructure support.</p>
+      </details>
+      <details class="service" name="services">
+        <summary><span class="service__title"><svg class="icon"><use href="#i-wrench"/></svg>Technical Support</span><svg class="icon service__toggle"><use href="#i-plus"/></svg></summary>
+        <p>Hardware and software diagnostics, fault identification, and problem resolution.</p>
+      </details>
+      <details class="service" name="services">
+        <summary><span class="service__title"><svg class="icon"><use href="#i-spark"/></svg>System Optimization</span><svg class="icon service__toggle"><use href="#i-plus"/></svg></summary>
+        <p>Improving system performance, reliability, and operational efficiency.</p>
+      </details>
+      <details class="service" name="services">
+        <summary><span class="service__title"><svg class="icon"><use href="#i-book"/></svg>Technical Education</span><svg class="icon service__toggle"><use href="#i-plus"/></svg></summary>
+        <p>Explaining complex technical concepts through clear and structured communication.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <h2 class="section__title"><span>Skills</span></h2>
+    <div class="skills__container container">
+      <div class="skills__row">
+        <h3 class="skills__name"><svg class="icon"><use href="#i-wrench"/></svg>Technical support</h3>
+        <div class="skills__chips"><span class="chip">Troubleshooting</span><span class="chip">Hardware diagnosis</span><span class="chip">Software diagnosis</span><span class="chip">User support</span><span class="chip">Software installation</span></div>
+      </div>
+      <div class="skills__row">
+        <h3 class="skills__name"><svg class="icon"><use href="#i-server"/></svg>Systems</h3>
+        <div class="skills__chips"><span class="chip">Windows 11</span><span class="chip">Windows Server</span><span class="chip">Linux</span><span class="chip">Active Directory</span><span class="chip">VirtualBox</span><span class="chip">BIOS/UEFI</span><span class="chip">Drivers</span></div>
+      </div>
+      <div class="skills__row">
+        <h3 class="skills__name"><svg class="icon"><use href="#i-network"/></svg>Networking</h3>
+        <div class="skills__chips"><span class="chip">Networking fundamentals</span><span class="chip">Network setup</span><span class="chip">Network maintenance</span></div>
+      </div>
+      <div class="skills__row">
+        <h3 class="skills__name"><svg class="icon"><use href="#i-chip"/></svg>Hardware</h3>
+        <div class="skills__chips"><span class="chip">Computer assembly</span><span class="chip">Installation</span><span class="chip">Maintenance</span><span class="chip">System optimization</span></div>
+      </div>
+      <div class="skills__row">
+        <h3 class="skills__name"><svg class="icon"><use href="#i-layers"/></svg>Other</h3>
+        <div class="skills__chips"><span class="chip">Microsoft Office Suite</span><span class="chip">Cybersecurity fundamentals</span><span class="chip">AI/ML fundamentals</span><span class="chip">Data analytics fundamentals</span><span class="chip">Web design</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="certs section" id="certs">
+    <h2 class="section__title"><span>Education &amp; Professional Development</span></h2>
+    <div class="container">
+      <div class="edu-cards">
+      <h3 class="subtitle">Professional <span>Diplomas</span></h3>
+      <div class="certs__container">
+        <article class="cert"><span class="cert__year">2023</span><h3>Web Designing Diploma</h3><p>Gatwick College of Business &amp; Technology</p></article>
+        <article class="cert"><span class="cert__year">2025</span><h3>HRM Diploma</h3><p>Aakaro Consulting Pvt. Ltd.</p></article>
+      </div>
+
+      <h3 class="subtitle">Technology &amp; <span>Engineering</span></h3>
+      <div class="certs__container">
+        <article class="cert"><span class="cert__year">2025</span><h3>Foundation in Cybersecurity</h3><p>American Corner</p></article>
+        <article class="cert"><span class="cert__year">2026</span><h3>Computer Science</h3><p>Udemy</p></article>
+        <article class="cert"><span class="cert__year">2025</span><h3>Data Science &amp; Analytics</h3><p>HP LIFE</p></article>
+        <article class="cert"><span class="cert__year">2026</span><h3>Technical Support</h3><p>Google</p></article>
+        <article class="cert"><span class="cert__year">2026</span><h3>IT Support Specialist</h3><p>Cisco Networking Academy</p></article>
+      </div>
+
+      <h3 class="subtitle">Specialized <span>Certifications</span></h3>
+      <div class="certs__container">
+        <article class="cert"><span class="cert__year">Certificate · 2023</span><h3>Surgical Suturing</h3><p>IMC - International Medical Campus</p></article>
+      </div>
+
+      <h3 class="subtitle">Teaching &amp; <span>Education</span></h3>
+      <div class="certs__container">
+        <article class="cert"><span class="cert__year">Certificate · 2023</span><h3>Teacher Training</h3><p>Warlton International Campus</p></article>
+      </div>
+
+      <h3 class="subtitle">Business &amp; Professional <span>Skills</span></h3>
+      <div class="certs__container">
+        <article class="cert"><span class="cert__year">2024</span><h3>Business English</h3><p>American Corner</p></article>
+        <article class="cert"><span class="cert__year">2025</span><h3>Digital Marketing</h3><p>Udemy</p></article>
+      </div>
+
+      <h3 class="subtitle">University &amp; Higher <span>Education</span></h3>
+      <div class="certs__container">
+        <article class="cert"><span class="cert__year">2026</span><h3>Department of English Graduate</h3><p>University of Peradeniya</p></article>
+        <article class="cert"><span class="cert__year">2026</span><h3>Trainee Full Stack Developer</h3><p>University of Moratuwa</p></article>
+        <article class="cert"><span class="cert__year">2026</span><h3>AI/ML Engineer, Stages 1-3</h3><p>SLIIT UNI</p></article>
+      </div>
+
+      <h3 class="subtitle">Academic <span>Qualifications</span></h3>
+      <div class="certs__container">
+        <article class="cert"><span class="cert__year">2023/24</span><h3>G.C.E. Advanced Level, Bio Science Stream</h3><p>Sri Ramakrishna Central College</p></article>
+        <article class="cert"><span class="cert__year">2019</span><h3>G.C.E. Ordinary Level</h3><p>Sri Ramakrishna Central College</p></article>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT I BRING -->
+  <section class="bring section" id="bring">
+    <h2 class="section__title">What I Bring to <span>Your Project</span></h2>
+    <div class="bring__container container">
+      <p class="bring__intro">I combine engineering knowledge, analytical thinking, and practical problem-solving to deliver technology solutions that work.</p>
+      <ul class="bring__list">
+          <li><svg class="icon"><use href="#i-check"/></svg><span>A systematic approach to identifying and resolving technical problems.</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Strong understanding of hardware and software integration.</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Practical, solution-oriented engineering mindset.</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Clear technical documentation and communication.</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>Commitment to continuous improvement and innovation.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <h2 class="section__title">Let's Build Something <span>That Works.</span></h2>
+    <div class="contact__container container">
+      <div class="contact__lead">
+        <p>Whether you need a computer system configured, an IT infrastructure improved, a network issue resolved, or technical expertise for your next project, I am ready to collaborate.</p>
+        <p>I welcome opportunities to work with businesses, organizations, entrepreneurs, and individuals who value reliable engineering and practical technology solutions.</p>
+        <h3>Have a project or technical challenge?</h3>
+        <p>Get in touch with a brief description of your requirements. Let's discuss how I can contribute to your next project.</p>
+        <ul class="contact__tags">
+          <li class="chip chip--accent">Available for collaboration</li>
+          <li class="chip chip--accent">Freelance projects</li>
+          <li class="chip chip--accent">IT opportunities</li>
+        </ul>
+      </div>
+
+      <div class="contact__list">
+        <div class="contact__item">
+          <svg class="icon"><use href="#i-mail"/></svg>
+          <div class="contact__text"><span class="contact__label">Email</span><span class="contact__value" id="email-val">mohamedalthafaa@gmail.com</span></div>
+          <button class="contact__action" type="button" id="copy-email" aria-label="Copy email"><svg class="icon"><use href="#i-copy"/></svg></button>
+        </div>
+        <div class="contact__item">
+          <svg class="icon"><use href="#i-phone"/></svg>
+          <div class="contact__text"><span class="contact__label">Phone</span><span class="contact__value" id="phone-val">+94 76-437-3965</span></div>
+          <button class="contact__action" type="button" id="copy-phone" aria-label="Copy phone number"><svg class="icon"><use href="#i-copy"/></svg></button>
+        </div>
+        <a class="contact__item" href="https://linkedin.com/in/mohamed-althaf-0654ba255" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-linkedin"/></svg>
+          <div class="contact__text"><span class="contact__label">LinkedIn</span><span class="contact__value">mohamed-althaf-0654ba255</span></div>
+          <span class="contact__action"><svg class="icon"><use href="#i-arrow-ur"/></svg></span>
+        </a>
+        <a class="contact__item" href="https://github.com/ALTHAF12167" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-github"/></svg>
+          <div class="contact__text"><span class="contact__label">GitHub</span><span class="contact__value">github.com/ALTHAF12167</span></div>
+          <span class="contact__action"><svg class="icon"><use href="#i-arrow-ur"/></svg></span>
+        </a>
+        <a class="contact__item" href="https://www.fiverr.com/s/yeWgWy5" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-bag"/></svg>
+          <div class="contact__text"><span class="contact__label">Fiverr</span><span class="contact__value">fiverr.com/s/yeWgWy5</span></div>
+          <span class="contact__action"><svg class="icon"><use href="#i-arrow-ur"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__container container">
+    <h2 class="footer__title">Have a project in mind?</h2>
+    <p class="footer__text">Let's turn your technical requirements into reliable solutions.</p>
+    <p class="footer__text">Whether you're looking for engineering collaboration, IT support, or professional technical services, I'm ready to connect.</p>
+    <p class="footer__cta">Let's work together.</p>
+    <a href="https://www.fiverr.com/s/yeWgWy5" target="_blank" rel="noopener" class="button">Hire me on Fiverr <svg class="icon"><use href="#i-arrow-ur"/></svg></a>
+    <ul class="footer__links">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Works</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certs">Education</a></li>
+    </ul>
+    <p class="footer__copy">&copy; 2026 Mohamed Althaf. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="#home" class="scrollup" id="scroll-up" aria-label="Back to top"><svg class="icon"><use href="#i-arrow-up"/></svg></a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
